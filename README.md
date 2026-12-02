@@ -224,18 +224,25 @@ The results showed that the elder fraud paper had a longer abstract despite havi
 
 ![Bar chart comparing abstract word counts for the Agents of Chaos and elder fraud research papers](docs/images/abstract_comparison.png)
 
-### How to Run
+## How to Run the Custom Project
 
-Run the project using:
+Clone the repository and open it in VS Code.
 
-uv run python -m nlp.pipeline_web_html
+From the project root, run the following commands:
 
-To create the comparison chart, run:
-
-uv run python src/create_chart.py
-
+```bash
+uv python install
 uv sync
 uv run python -m nlp.pipeline_web_html
 uv run python src/create_chart.py
+```
 
-The chart and additional results are available in docs/index.md.
+### Expected Results
+
+- Successful execution of the EVTL pipeline.
+- A processed CSV containing extracted metadata.
+- A bar chart comparing the abstract word counts of both research papers.
+
+The chart is saved in `docs/images/abstract_comparison.png`.
+
+Additional results and interpretation are available in `docs/index.md`.
